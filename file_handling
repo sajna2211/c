@@ -1,0 +1,25 @@
+// Online C compiler to run C program online
+#include <stdio.h>
+int main()
+{
+    FILE*fp;
+    char ch[100];
+    fp=fopen("student.txt","r");
+    if(fp==NULL)
+    {
+        printf("Error");
+        return 1;
+    }
+    while(fgets(ch,100,fp)!=NULL)
+    {
+        printf("%s",ch);
+    }
+    fclose(fp);
+    
+    return 0;
+}
+
+
+Error
+
+=== Code Exited With Errors ===
