@@ -1,0 +1,214 @@
+// Online C compiler to run C program online
+#include <stdio.h>
+struct employee
+{
+    int id;
+    char name [50];
+    float salary;
+};
+int main() 
+{
+  struct employee s1;
+  printf("enter employee id \n");
+  scanf("%d",&s1.id);
+  printf("enter a employee name \n");
+  scanf("\n");
+  scanf("%[^\n]",&s1.name);
+  printf("enter employee salary \n");
+  scanf("%f",&s1.salary);
+  printf("employee:\n id:%d\n name:%s\n salary:%2f",s1.id,s1.name,s1.salary);
+    return 0;
+}
+
+OUTPUT:
+enter employee id 
+67
+enter a employee name 
+BOOMIKA
+enter employee salary 
+45000.576
+employee:
+ id:67
+ name:BOOMIKA
+ salary:45000.574219
+
+=== Code Execution Successful ===
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+// Online C compiler to run C program online
+#include <stdio.h>
+struct student
+{
+    int roll_no;
+    char name [50];
+    float marks;
+};
+int main() 
+{
+  struct student s1;
+  printf("enter student roll no \n");
+  scanf("%d",&s1.roll_no);
+  printf("enter a student name \n");
+  scanf("\n");
+  scanf("%[^\n]",&s1.name);
+  printf("enter student marks \n");
+  scanf("%f",&s1.marks);
+  printf("Student:\n roll_no:%d\n name:%s\n marks:%2f",s1.roll_no,s1.name,s1.marks);
+    return 0;
+}
+
+OUTPUT:
+enter student roll no 
+21
+enter a student name 
+KRIS
+enter student marks 
+550
+Student:
+ roll_no:21
+ name:KRIS
+ marks:550.000000
+
+=== Code Execution Successful ===
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+// Online C compiler to run C program online
+#include <stdio.h>
+struct book
+{
+    char book_name[50];
+    char author [50];
+    float price;
+};
+int main() 
+{
+  struct book s1;
+  printf("enter book name \n");
+  scanf("\n");
+  scanf("%[^\n]",&s1.book_name);
+  printf("enter author name \n");
+  scanf("\n");
+  scanf("%[^\n]",&s1.author);
+  printf("enter book's price \n");
+  scanf("%f",&s1.price);
+  printf("Book:\n book_name:%s\n author:%s\n price:%f",s1.book_name,s1.author,s1.price);
+    return 0;
+}
+
+OUTPUT:
+
+enter book name 
+TWISTED GAMES
+enter author name 
+ANA HUANG
+enter book's price 
+550.890
+Book:
+ book_name:TWISTED GAMES
+ author:ANA HUANG
+ price:550.890015
+
+=== Code Execution Successful ===
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+// Online C compiler to run C program online
+#include <stdio.h>
+struct product
+{
+    int id;
+    char product_name [50];
+    float price;
+    int quantity;
+};
+int main() 
+{
+  struct product s1;
+  printf("enter product id\n");
+  scanf("%d",&s1.id);
+  printf("enter product name\n");
+  scanf("\n");
+  scanf("%[^\n]",&s1.product_name);
+  printf("enter product's price\n");
+  scanf("%f",&s1.price);
+  printf("enter product's quantity");
+  scanf("%d",&s1.quantity);
+  printf("Product:\n id:%d\n product_name:%s\n price:%f\n quantity:%d\n",s1.id,s1.product_name,s1.price,s1.quantity);
+    return 0;
+}
+
+OUTPUT:
+
+enter product id
+67
+enter product name
+MAMAEARTH CHARCOAL FACEWASH
+enter product's price
+250.352
+enter product's quantity150
+Product:
+ id:67
+ product_name:MAMAEARTH CHARCOAL FACEWASH
+ price:250.352005
+ quantity:150
+
+
+=== Code Execution Successful ===
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+// Online C compiler to run C program online
+#include <stdio.h>
+struct student
+{
+    char name[50];
+    int marks;
+};
+int main() 
+{
+    struct student s1,s2;
+    //Input for student 1
+    printf("enter a name of a student 1: \n");
+    scanf("%s",s1.name);
+    printf("enter marks of student 1: \n");
+    scanf("%d",&s1.marks);
+    
+    //Input for student 2
+    printf("enter a name of a student 2: \n");
+    scanf("%s",s2.name);
+    printf("enter marks of student : \n");
+    scanf("%d",&s2.marks);
+    
+    //compare marks
+    if(s1.marks>s2.marks)
+    {
+        printf("%s scored higher with %d marks\n",s1.name,s1.marks);
+    }
+    else if(s2.marks>s1.marks)
+    {
+        printf("%s scored higher with %d marks\n",s2.name,s2.marks);
+    }
+    else
+    {
+        printf("both of them scored equal marks");
+    }
+    
+    return 0;
+}	
+
+OUTPUT:
+
+enter a name of a student 1: 
+priyan
+enter marks of student 1: 
+564
+enter a name of a student 2: 
+sajju
+enter marks of student : 
+454
+priyan scored higher with 564 marks
+
+
+=== Code Execution Successful ===
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
