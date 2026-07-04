@@ -1,0 +1,134 @@
+#include <stdio.h>
+#include <stdlib.h>
+//declaring pointer and printing value and address of variable
+/*
+int main()
+{
+    int a=100;
+    int*v=&a;
+    printf("%d\n",&a);
+    printf("%d\n",*v);
+    return 0;
+}
+*/
+
+//swapping two numbers
+/*int main()
+{
+    int a=30;
+    int b=50;
+    int*s=&a;
+    int*t=&b;
+
+    int temp;
+    temp=*s;
+    *s=*t;
+    *t=temp;
+    printf("aftr swapping... a:%d , b:%d",*s,*t);
+
+    return 0;
+}*/
+
+//storing value and diplaying it
+/*int main()
+{
+    int a=35;
+    int *p=&a;
+
+    printf("value = %d\n",*p);
+
+    return 0;
+}*/
+
+//sum of 2 numbers
+/*int main()
+{
+    int a=20;
+    int b=30;
+    int *p=&a;
+    int *q=&b;
+
+    printf("the sum is %d\n",*p+*q);
+
+    return 0;
+}*/
+
+//finding largest of 2 numbers
+/*int main()
+{
+     int a=20;
+    int b=30;
+    int *p=&a;
+    int *q=&b;
+if(*p>*q)
+{
+    printf("a value is larger %d\n",*p);
+}
+else
+
+{
+    printf("b value is larger %d\n",*q);
+}
+
+}*/
+
+//increment and decrement
+/*int main()
+{
+    int a=10;
+    int *p=&a;
+
+    (*p)++;
+    printf("aftr increment=%d\n",*p);
+
+     (*p)--;
+    printf("aftr decrement=%d\n",*p);
+
+}*/
+
+//changing value of a variable
+/*int main()
+{
+  int a=30;
+  int*p=&a;
+  *p=50;
+
+  printf("the new value is %d\n",a);
+}*/
+
+//finding the number is even or odd
+/*int main()
+{
+    int a=30;
+    int*p=&a;
+
+if(*p%2==0)
+{
+    printf("%d is even\n",*p);
+}
+else
+{
+    printf("%d is odd\n",*p);
+}
+}*/
+
+//finding square of the number
+/*int main()
+{
+    int a;
+    printf("enter a number");
+    scanf("%d",a)
+    int*p=&a;
+
+    printf("the square =%d\n",(*p)*(*p));
+}*/
+
+//finding cube of the number
+/*int main()
+{
+    int a=6;
+    int*p=&a;
+
+    printf("the cube =%d",(*p)*(*p)*(*p));
+}*/
+
